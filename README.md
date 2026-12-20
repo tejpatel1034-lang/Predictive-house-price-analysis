@@ -509,11 +509,6 @@ print(f"Estimated price: ₹{model.predict(new_house)[0]:,.0f}")
 <div align="center">
 
 ### **Tej Patel**
-*Junior Data Scientist · Machine Learning Enthusiast*
-
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-6E7681?style=for-the-badge&logo=github&logoColor=white)](https://github.com/<your-username>)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-3D5AFE?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/<your-linkedin-id>)
-[![Email](https://img.shields.io/badge/Email-Contact-FF9933?style=for-the-badge&logo=gmail&logoColor=white)](mailto:<your-email>)
 
 </div>
 
